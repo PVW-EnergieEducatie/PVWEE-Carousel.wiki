@@ -17,7 +17,7 @@ services:
     container_name: carousel
     image: ghcr.io/pvw-energieeducatie/pvwee-carousel:latest
     ports:
-      - 8085:8085
+      - 8085:8082
     environment:
       - MQTT_URL=ws://<PUBLIC-IP>:8885 # REPLACE IP
 
