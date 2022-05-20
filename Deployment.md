@@ -18,8 +18,6 @@ services:
       - 8085:8085
     environment:
       - MQTT_URL=ws://<PUBLIC-IP>:8885 # REPLACE IP
-    volumes:
-      - ./nginx.conf:/etc/nginx/conf.d/nginx.conf
 
   mqtt:
     hostname: mqtt
